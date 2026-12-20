@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buffalo Ranch Chicken</title>
+<style>
+  :root{
+    --bg:#faf7f2;
+    --surface:#ffffff;
+    --border:#e6ddd0;
+    --ink:#2a231c;
+    --ink-soft:#6b6155;
+    --accent:#b5502f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1c1815;
+      --surface:#242019;
+      --border:#3a332a;
+      --ink:#f2ece2;
+      --ink-soft:#b3a89a;
+      --accent:#e08659;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1c1815;
+    --surface:#242019;
+    --border:#3a332a;
+    --ink:#f2ece2;
+    --ink-soft:#b3a89a;
+    --accent:#e08659;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    padding-inline: 16px;
+    padding-block: 32px;
+    line-height: 1.55;
+  }
+  main{ max-width: 680px; margin: 0 auto; }
+  h1{ font-size: 2rem; margin: 0 0 6px; }
+  p.dek{ color: var(--ink-soft); margin: 0 0 20px; max-width: 60ch; }
+  p.meta{ font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 24px; }
+  p.meta b{ color: var(--ink); }
+  h2{ font-size: 1.2rem; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 28px 0 12px; }
+  ul, ol{ padding-left: 1.4em; margin: 0; }
+  li{ margin-bottom: 8px; }
+  .nutrition{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    margin: 0 0 20px;
+  }
+  .note{ font-size: 0.9rem; color: var(--ink-soft); margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<main itemscope itemtype="https://schema.org/Recipe">
+  <h1 itemprop="name">Buffalo Ranch Chicken</h1>
+  <p class="dek" itemprop="description">Slow-cooker shredded chicken tossed in buffalo ranch sauce, served with roasted russet potatoes, broccoli, and a ranch Greek yogurt drizzle.</p>
+  <p class="meta">
+    <b>Yield:</b> <span itemprop="recipeYield">7 servings</span> &nbsp;·&nbsp;
+    <b>Prep:</b> <time itemprop="prepTime" datetime="PT25M">25 min</time> &nbsp;·&nbsp;
+    <b>Cook:</b> <time itemprop="cookTime" datetime="PT4H">4 hr</time>
+  </p>
+
+  <div class="nutrition" itemprop="nutrition" itemscope itemtype="https://schema.org/NutritionInformation">
+    <span><b>590</b> cal <meta itemprop="calories" content="590 kcal"></span>
+    <span><b>58g</b> protein <meta itemprop="proteinContent" content="58 g"></span>
+    <span><b>60g</b> carbs <meta itemprop="carbohydrateContent" content="60 g"></span>
+    <span><b>14g</b> fat <meta itemprop="fatContent" content="14 g"></span>
+    <span><b>8g</b> fiber <meta itemprop="fiberContent" content="8 g"></span>
+    <meta itemprop="servingSize" content="1 container (about 3 cups)">
+  </div>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li itemprop="recipeIngredient">3 lb boneless, skinless chicken breast</li>
+    <li itemprop="recipeIngredient">3.5 lb russet potatoes, scrubbed and cut into 1-inch cubes</li>
+    <li itemprop="recipeIngredient">3 lb broccoli, cut into florets</li>
+    <li itemprop="recipeIngredient">6 tbsp ranch seasoning mix (such as Hidden Valley, 8 oz canister), divided</li>
+    <li itemprop="recipeIngredient">1/2 cup buffalo sauce (such as Frank's RedHot), divided</li>
+    <li itemprop="recipeIngredient">1/2 cup low-sodium chicken broth</li>
+    <li itemprop="recipeIngredient">2 tbsp butter</li>
+    <li itemprop="recipeIngredient">2 tbsp olive oil, divided</li>
+    <li itemprop="recipeIngredient">1 cup nonfat plain Greek yogurt (245 g)</li>
+    <li itemprop="recipeIngredient">1/2 tsp black pepper</li>
+    <li itemprop="recipeIngredient">2 tbsp chopped chives or sliced scallions</li>
+  </ul>
+
+  <h2>Instructions</h2>
+  <ol>
+    <li id="step-0-0" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Place the chicken in a slow cooker. Sprinkle with 3 tbsp of the ranch seasoning, then pour in the chicken broth and 1/4 cup of the buffalo sauce. Cook on low for 4 to 5 hours (or on high for 2 to 2.5 hours) until the chicken reaches 165°F and shreds easily.</span></li>
+    <li id="step-0-1" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">About 1 hour before the chicken is done, heat the oven to 425°F. Toss the potatoes with 1 tbsp of the olive oil and 1 1/2 tbsp of the ranch seasoning. Spread on two sheet pans and roast for 20 minutes.</span></li>
+    <li id="step-0-2" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Toss the broccoli with the remaining 1 tbsp olive oil and the black pepper. Add it to the sheet pans, stir the potatoes, and roast 20 to 25 minutes more, until the potatoes are golden and the broccoli is charred at the edges.</span></li>
+    <li id="step-0-3" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Stir the remaining 1 1/2 tbsp ranch seasoning into the Greek yogurt. Add a splash of water to thin it to a drizzling consistency and refrigerate until serving.</span></li>
+    <li id="step-0-4" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Shred the chicken with two forks right in the slow cooker. Melt the butter, stir it into the remaining 1/4 cup buffalo sauce, and toss with the chicken and its juices.</span></li>
+    <li id="step-0-5" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Divide the potatoes, broccoli, and chicken evenly into 7 containers. At serving, drizzle each with about 3 tablespoons of the ranch yogurt and top with chives.</span></li>
+  </ol>
+
+  <p class="note">Macros are estimates for one container (about 1/7 of the batch) and can vary about 10% by brand, especially the ranch seasoning mix and buffalo sauce. Both are high in sodium. Keeps 4 days refrigerated. Store the ranch yogurt separately and add it after reheating.</p>
+</main>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org/","@type":"Recipe","name":"Buffalo Ranch Chicken","description":"Slow-cooker shredded chicken tossed in buffalo ranch sauce, served with roasted russet potatoes, broccoli, and a ranch Greek yogurt drizzle.","recipeYield":"7 servings","prepTime":"PT25M","cookTime":"PT4H","totalTime":"PT4H25M","recipeCategory":"Main Course","recipeCuisine":"American","recipeIngredient":["3 lb boneless, skinless chicken breast","3.5 lb russet potatoes, scrubbed and cut into 1-inch cubes","3 lb broccoli, cut into florets","6 tbsp ranch seasoning mix (such as Hidden Valley, 8 oz canister), divided","1/2 cup buffalo sauce (such as Frank's RedHot), divided","1/2 cup low-sodium chicken broth","2 tbsp butter","2 tbsp olive oil, divided","1 cup nonfat plain Greek yogurt (245 g)","1/2 tsp black pepper","2 tbsp chopped chives or sliced scallions"],"recipeInstructions":[{"@type":"HowToStep","text":"Place the chicken in a slow cooker. Sprinkle with 3 tbsp of the ranch seasoning, then pour in the chicken broth and 1/4 cup of the buffalo sauce. Cook on low for 4 to 5 hours (or on high for 2 to 2.5 hours) until the chicken reaches 165°F and shreds easily.","name":"Place the chicken in a slow cooker. Sprinkle with 3 tbsp of the ranch seasoning, then pour in the chicken broth and 1/4 cup of the buffalo sauce. Cook on low for 4 to 5 hours (or on high for 2 to 2.5 hours) until the chicken reaches 165°F and shreds easily.","url":"https://ronarbo.github.io/Recipes/buffalo-ranch-chicken.html#step-0-0"},{"@type":"HowToStep","text":"About 1 hour before the chicken is done, heat the oven to 425°F. Toss the potatoes with 1 tbsp of the olive oil and 1 1/2 tbsp of the ranch seasoning. Spread on two sheet pans and roast for 20 minutes.","name":"About 1 hour before the chicken is done, heat the oven to 425°F. Toss the potatoes with 1 tbsp of the olive oil and 1 1/2 tbsp of the ranch seasoning. Spread on two sheet pans and roast for 20 minutes.","url":"https://ronarbo.github.io/Recipes/buffalo-ranch-chicken.html#step-0-1"},{"@type":"HowToStep","text":"Toss the broccoli with the remaining 1 tbsp olive oil and the black pepper. Add it to the sheet pans, stir the potatoes, and roast 20 to 25 minutes more, until the potatoes are golden and the broccoli is charred at the edges.","name":"Toss the broccoli with the remaining 1 tbsp olive oil and the black pepper. Add it to the sheet pans, stir the potatoes, and roast 20 to 25 minutes more, until the potatoes are golden and the broccoli is charred at the edges.","url":"https://ronarbo.github.io/Recipes/buffalo-ranch-chicken.html#step-0-2"},{"@type":"HowToStep","text":"Stir the remaining 1 1/2 tbsp ranch seasoning into the Greek yogurt. Add a splash of water to thin it to a drizzling consistency and refrigerate until serving.","name":"Stir the remaining 1 1/2 tbsp ranch seasoning into the Greek yogurt. Add a splash of water to thin it to a drizzling consistency and refrigerate until serving.","url":"https://ronarbo.github.io/Recipes/buffalo-ranch-chicken.html#step-0-3"},{"@type":"HowToStep","text":"Shred the chicken with two forks right in the slow cooker. Melt the butter, stir it into the remaining 1/4 cup buffalo sauce, and toss with the chicken and its juices.","name":"Shred the chicken with two forks right in the slow cooker. Melt the butter, stir it into the remaining 1/4 cup buffalo sauce, and toss with the chicken and its juices.","url":"https://ronarbo.github.io/Recipes/buffalo-ranch-chicken.html#step-0-4"},{"@type":"HowToStep","text":"Divide the potatoes, broccoli, and chicken evenly into 7 containers. At serving, drizzle each with about 3 tablespoons of the ranch yogurt and top with chives.","name":"Divide the potatoes, broccoli, and chicken evenly into 7 containers. At serving, drizzle each with about 3 tablespoons of the ranch yogurt and top with chives.","url":"https://ronarbo.github.io/Recipes/buffalo-ranch-chicken.html#step-0-5"}],"nutrition":{"@type":"NutritionInformation","servingSize":"1 container (about 3 cups)","calories":"590 kcal","proteinContent":"58 g","carbohydrateContent":"60 g","fatContent":"14 g","fiberContent":"8 g"}}
+</script>
+</body>
+</html>
