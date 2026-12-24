@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meal Prep Recipes</title>
+<style>
+  :root{
+    --bg:#faf7f2;
+    --surface:#ffffff;
+    --border:#e6ddd0;
+    --ink:#2a231c;
+    --ink-soft:#6b6155;
+    --accent:#b5502f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1c1815;
+      --surface:#242019;
+      --border:#3a332a;
+      --ink:#f2ece2;
+      --ink-soft:#b3a89a;
+      --accent:#e08659;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1c1815;
+    --surface:#242019;
+    --border:#3a332a;
+    --ink:#f2ece2;
+    --ink-soft:#b3a89a;
+    --accent:#e08659;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    padding-inline: 16px;
+    padding-block: 32px;
+    line-height: 1.55;
+  }
+  main{ max-width: 680px; margin: 0 auto; }
+  h1{ font-size: 2rem; margin: 0 0 6px; }
+  p.dek{ color: var(--ink-soft); margin: 0 0 20px; max-width: 60ch; }
+  p.meta{ font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 24px; }
+  p.meta b{ color: var(--ink); }
+  h2{ font-size: 1.2rem; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 28px 0 12px; }
+  ul, ol{ padding-left: 1.4em; margin: 0; }
+  li{ margin-bottom: 8px; }
+  .note{ font-size: 0.9rem; color: var(--ink-soft); margin-top: 24px; }
+
+  a{ color: var(--accent); }
+  ul.index{ list-style: none; padding: 0; }
+  ul.index li{ background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 16px; margin-bottom: 10px; }
+  ul.index a{ font-size: 1.1rem; font-weight: bold; text-decoration: none; display: block; }
+  ul.index span{ font-size: 0.9rem; color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Meal Prep Recipes</h1>
+  <p class="dek">High-protein recipes, with macros per serving. Tap a recipe to open it.</p>
+
+  <h2>Mains</h2>
+  <ul class="index">
+    <li><a href="korean-beef-bbq-bowl.html">Korean Beef BBQ Bowl</a><span>590 cal &middot; 49g protein &middot; 7 servings</span></li>
+    <li><a href="buffalo-ranch-chicken.html">Buffalo Ranch Chicken</a><span>590 cal &middot; 58g protein &middot; 7 servings</span></li>
+    <li><a href="chicken-tikka-masala.html">Chicken Tikka Masala</a><span>615 cal &middot; 62g protein &middot; 7 servings</span></li>
+    <li><a href="turkey-chili.html">Healthy Turkey Chili</a><span>600 cal &middot; 55g protein &middot; 7 servings</span></li>
+  </ul>
+
+  <h2>Desserts</h2>
+  <ul class="index">
+    <li><a href="pumpkin-cheesecake.html">Pumpkin Cheesecake</a><span>120 cal &middot; 12g protein &middot; 8 servings</span></li>
+    <li><a href="gingerbread-pumpkin-cheesecake.html">Gingerbread Pumpkin Cheesecake with Cranberry Topping</a><span>180 cal &middot; 13g protein &middot; 8 servings</span></li>
+  </ul>
+</main>
+</body>
+</html>
