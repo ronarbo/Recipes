@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marry Me Chicken</title>
+<style>
+  :root{
+    --bg:#faf7f2;
+    --surface:#ffffff;
+    --border:#e6ddd0;
+    --ink:#2a231c;
+    --ink-soft:#6b6155;
+    --accent:#b5502f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1c1815;
+      --surface:#242019;
+      --border:#3a332a;
+      --ink:#f2ece2;
+      --ink-soft:#b3a89a;
+      --accent:#e08659;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1c1815;
+    --surface:#242019;
+    --border:#3a332a;
+    --ink:#f2ece2;
+    --ink-soft:#b3a89a;
+    --accent:#e08659;
+  }
+  *{ box-sizing: border-box; }
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    padding-inline: 16px;
+    padding-block: 32px;
+    line-height: 1.55;
+  }
+  main{ max-width: 680px; margin: 0 auto; }
+  h1{ font-size: 2rem; margin: 0 0 6px; }
+  p.dek{ color: var(--ink-soft); margin: 0 0 20px; max-width: 60ch; }
+  p.meta{ font-size: 0.95rem; color: var(--ink-soft); margin: 0 0 24px; }
+  p.meta b{ color: var(--ink); }
+  h2{ font-size: 1.2rem; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 28px 0 12px; }
+  ul, ol{ padding-left: 1.4em; margin: 0; }
+  li{ margin-bottom: 8px; }
+  .nutrition{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 18px;
+    font-size: 0.95rem;
+    margin: 0 0 20px;
+  }
+  .note{ font-size: 0.9rem; color: var(--ink-soft); margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<main itemscope itemtype="https://schema.org/Recipe">
+  <h1 itemprop="name">Marry Me Chicken</h1>
+  <p class="dek" itemprop="description">High-protein marry me chicken: seared chicken breast in a creamy sun-dried tomato, garlic, and Parmesan sauce made with Greek yogurt instead of cream, with spinach, served over jasmine rice.</p>
+  <p class="meta">
+    <b>Yield:</b> <span itemprop="recipeYield">7 servings</span> &nbsp;·&nbsp;
+    <b>Prep:</b> <time itemprop="prepTime" datetime="PT15M">15 min</time> &nbsp;·&nbsp;
+    <b>Cook:</b> <time itemprop="cookTime" datetime="PT35M">35 min</time>
+  </p>
+
+  <div class="nutrition" itemprop="nutrition" itemscope itemtype="https://schema.org/NutritionInformation">
+    <span><b>585</b> cal <meta itemprop="calories" content="585 kcal"></span>
+    <span><b>60g</b> protein <meta itemprop="proteinContent" content="60 g"></span>
+    <span><b>48g</b> carbs <meta itemprop="carbohydrateContent" content="48 g"></span>
+    <span><b>17g</b> fat <meta itemprop="fatContent" content="17 g"></span>
+    <span><b>4g</b> fiber <meta itemprop="fiberContent" content="4 g"></span>
+    <meta itemprop="servingSize" content="1 container (about 3 cups)">
+  </div>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li itemprop="recipeIngredient">3 lb boneless, skinless chicken breast, cut into 1 1/2-inch chunks</li>
+    <li itemprop="recipeIngredient">2 tbsp oil from the jar of sun-dried tomatoes, divided</li>
+    <li itemprop="recipeIngredient">6 oz (about 1 cup) oil-packed sun-dried tomatoes, drained and chopped</li>
+    <li itemprop="recipeIngredient">2 tbsp tomato paste</li>
+    <li itemprop="recipeIngredient">2 tbsp minced garlic</li>
+    <li itemprop="recipeIngredient">2 tsp dried thyme</li>
+    <li itemprop="recipeIngredient">2 tsp paprika</li>
+    <li itemprop="recipeIngredient">1 tsp dried oregano</li>
+    <li itemprop="recipeIngredient">1/2 tsp red pepper flakes</li>
+    <li itemprop="recipeIngredient">1 1/2 tsp kosher salt, divided</li>
+    <li itemprop="recipeIngredient">1/2 tsp black pepper</li>
+    <li itemprop="recipeIngredient">2 cups low-sodium chicken broth</li>
+    <li itemprop="recipeIngredient">1 lb fresh baby spinach</li>
+    <li itemprop="recipeIngredient">1 1/2 cups nonfat plain Greek yogurt (370 g)</li>
+    <li itemprop="recipeIngredient">3/4 cup finely grated Parmesan (75 g)</li>
+    <li itemprop="recipeIngredient">1/2 cup chopped fresh basil</li>
+    <li itemprop="recipeIngredient">2 tbsp lemon juice</li>
+    <li itemprop="recipeIngredient">1.5 cups jasmine rice, dry (300 g)</li>
+  </ul>
+
+  <h2>Instructions</h2>
+  <ol>
+    <li id="step-0-0" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Rinse the jasmine rice until the water runs mostly clear and add it to the Zojirushi with 1/4 tsp of the salt. Fill with water to the 2-cup line for white rice (1.5 US cups dry rice is 2 Zojirushi cups) and cook on the White Rice setting. Leave it on Keep Warm until serving.</span></li>
+    <li id="step-0-1" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Toss the chicken with the thyme, paprika, oregano, black pepper, and 1 tsp of the salt.</span></li>
+    <li id="step-0-2" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Heat 1 tbsp of the sun-dried tomato oil in a large, heavy pot or Dutch oven over medium-high heat. Sear the chicken in 2 or 3 batches, about 2 minutes per side, until browned. Do not crowd the pot. Move each batch to a plate. The chicken does not need to cook through.</span></li>
+    <li id="step-0-3" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Reduce the heat to medium and add the remaining 1 tbsp oil, the garlic, red pepper flakes, and tomato paste. Cook 1 minute, stirring. Add the sun-dried tomatoes and the broth, scraping up the browned bits from the bottom of the pot. Simmer 5 minutes.</span></li>
+    <li id="step-0-4" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Return the chicken and any juices to the pot. Cover and simmer 8 to 10 minutes, stirring occasionally, until the chicken reaches 165°F. Add the spinach a few handfuls at a time and stir until wilted, 2 to 3 minutes.</span></li>
+    <li id="step-0-5" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Remove the pot from the heat and let it cool for 1 minute. Stir 1/2 cup of the yogurt with a ladle of the hot sauce in a bowl, then stir it back into the pot along with the remaining yogurt. Stir in the Parmesan, basil, lemon juice, and the remaining 1/4 tsp salt. Taste and add salt if needed.</span></li>
+    <li id="step-0-6" itemprop="recipeInstructions" itemscope itemtype="https://schema.org/HowToStep"><span itemprop="text">Divide the rice and the chicken into 7 containers. Keeps 4 days refrigerated.</span></li>
+  </ol>
+
+  <p class="note">Macros are estimates for one container (about 1/7 of the batch) and can vary about 10% by brand of sun-dried tomatoes and Parmesan. Stirring the yogurt in off the heat keeps it from curdling. The sauce thickens as it sits, so add a splash of water when you reheat it.</p>
+</main>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org/","@type":"Recipe","name":"Marry Me Chicken","description":"High-protein marry me chicken: seared chicken breast in a creamy sun-dried tomato, garlic, and Parmesan sauce made with Greek yogurt instead of cream, with spinach, served over jasmine rice.","recipeYield":"7 servings","prepTime":"PT15M","cookTime":"PT35M","totalTime":"PT50M","recipeCategory":"Main Course","recipeCuisine":"Italian-American","recipeIngredient":["3 lb boneless, skinless chicken breast, cut into 1 1/2-inch chunks","2 tbsp oil from the jar of sun-dried tomatoes, divided","6 oz (about 1 cup) oil-packed sun-dried tomatoes, drained and chopped","2 tbsp tomato paste","2 tbsp minced garlic","2 tsp dried thyme","2 tsp paprika","1 tsp dried oregano","1/2 tsp red pepper flakes","1 1/2 tsp kosher salt, divided","1/2 tsp black pepper","2 cups low-sodium chicken broth","1 lb fresh baby spinach","1 1/2 cups nonfat plain Greek yogurt (370 g)","3/4 cup finely grated Parmesan (75 g)","1/2 cup chopped fresh basil","2 tbsp lemon juice","1.5 cups jasmine rice, dry (300 g)"],"recipeInstructions":[{"@type":"HowToStep","text":"Rinse the jasmine rice until the water runs mostly clear and add it to the Zojirushi with 1/4 tsp of the salt. Fill with water to the 2-cup line for white rice (1.5 US cups dry rice is 2 Zojirushi cups) and cook on the White Rice setting. Leave it on Keep Warm until serving.","name":"Rinse the jasmine rice until the water runs mostly clear and add it to the Zojirushi with 1/4 tsp of the salt. Fill with water to the 2-cup line for white rice (1.5 US cups dry rice is 2 Zojirushi cups) and cook on the White Rice setting. Leave it on Keep Warm until serving.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-0"},{"@type":"HowToStep","text":"Toss the chicken with the thyme, paprika, oregano, black pepper, and 1 tsp of the salt.","name":"Toss the chicken with the thyme, paprika, oregano, black pepper, and 1 tsp of the salt.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-1"},{"@type":"HowToStep","text":"Heat 1 tbsp of the sun-dried tomato oil in a large, heavy pot or Dutch oven over medium-high heat. Sear the chicken in 2 or 3 batches, about 2 minutes per side, until browned. Do not crowd the pot. Move each batch to a plate. The chicken does not need to cook through.","name":"Heat 1 tbsp of the sun-dried tomato oil in a large, heavy pot or Dutch oven over medium-high heat. Sear the chicken in 2 or 3 batches, about 2 minutes per side, until browned. Do not crowd the pot. Move each batch to a plate. The chicken does not need to cook through.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-2"},{"@type":"HowToStep","text":"Reduce the heat to medium and add the remaining 1 tbsp oil, the garlic, red pepper flakes, and tomato paste. Cook 1 minute, stirring. Add the sun-dried tomatoes and the broth, scraping up the browned bits from the bottom of the pot. Simmer 5 minutes.","name":"Reduce the heat to medium and add the remaining 1 tbsp oil, the garlic, red pepper flakes, and tomato paste. Cook 1 minute, stirring. Add the sun-dried tomatoes and the broth, scraping up the browned bits from the bottom of the pot. Simmer 5 minutes.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-3"},{"@type":"HowToStep","text":"Return the chicken and any juices to the pot. Cover and simmer 8 to 10 minutes, stirring occasionally, until the chicken reaches 165°F. Add the spinach a few handfuls at a time and stir until wilted, 2 to 3 minutes.","name":"Return the chicken and any juices to the pot. Cover and simmer 8 to 10 minutes, stirring occasionally, until the chicken reaches 165°F. Add the spinach a few handfuls at a time and stir until wilted, 2 to 3 minutes.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-4"},{"@type":"HowToStep","text":"Remove the pot from the heat and let it cool for 1 minute. Stir 1/2 cup of the yogurt with a ladle of the hot sauce in a bowl, then stir it back into the pot along with the remaining yogurt. Stir in the Parmesan, basil, lemon juice, and the remaining 1/4 tsp salt. Taste and add salt if needed.","name":"Remove the pot from the heat and let it cool for 1 minute. Stir 1/2 cup of the yogurt with a ladle of the hot sauce in a bowl, then stir it back into the pot along with the remaining yogurt. Stir in the Parmesan, basil, lemon juice, and the remaining 1/4 tsp salt. Taste and add salt if needed.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-5"},{"@type":"HowToStep","text":"Divide the rice and the chicken into 7 containers. Keeps 4 days refrigerated.","name":"Divide the rice and the chicken into 7 containers. Keeps 4 days refrigerated.","url":"https://ronarbo.github.io/Recipes/marry-me-chicken.html#step-0-6"}],"nutrition":{"@type":"NutritionInformation","servingSize":"1 container (about 3 cups)","calories":"585 kcal","proteinContent":"60 g","carbohydrateContent":"48 g","fatContent":"17 g","fiberContent":"4 g"}}
+</script>
+</body>
+</html>
